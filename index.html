@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Character - Mondstadt (HTML + CSS Only)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Checkbox điều khiển Modal Log In & Download (không cần JS) -->
+  <input type="checkbox" id="login-modal-toggle" class="sr-toggle" />
+  <input type="checkbox" id="download-modal-toggle" class="sr-toggle" />
+
+  <div class="stage">
+    <!-- Top bar -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <div class="brand-logo">GENSHIN IMPACT</div>
+        <ul class="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#news">News</a></li>
+          <li class="active"><a href="#char-jean">Characters</a></li>
+          <li class="has-sub">
+            <span>Explore ▾</span>
+            <ul class="dropdown-menu">
+              <li><a href="#explore-teyvat">Teyvat</a></li>
+              <li><a href="#explore-lore">Lore</a></li>
+              <li><a href="#explore-media">Media</a></li>
+            </ul>
+          </li>
+          <li><a href="#hoyolab">HoYoLAB</a></li>
+          <li><a href="#topup">Top Up</a></li>
+          <li><a href="#redeem">Redeem Code</a></li>
+        </ul>
+      </div>
+
+      <div class="topbar-right">
+        <label for="login-modal-toggle" class="login-btn">
+          <span>Log In</span>
+          <span class="avatar-dot"></span>
+        </label>
+        <label for="download-modal-toggle" class="download-btn">Download</label>
+      </div>
+    </header>
+
+    <!-- Main area -->
+    <main class="main-content">
+    
+
+      <!-- Vùng hiển thị nhân vật qua :target (bấm thẻ dưới đáy hoặc link sẽ đổi nhân vật) -->
+      <div class="character-views">
+        <!-- JEAN (mặc định hiển thị khi chưa có :target hoặc khi #char-jean) -->
+        <section id="char-jean" class="char-panel default-panel">
+          <div class="char-info">
+            <h1 class="char-name">JEAN</h1>
+
+            <div class="va-row">
+              <div class="va-box">
+                <span>◇</span>
+                <span class="va-jp">VA: SAITO Chiwa</span>
+                <span class="va-en">VA: Stephanie Southerland</span>
+              </div>
+              <span class="voice-badge" title="Cần JS để phát âm thanh thực tế">🎙</span>
+              <label class="lang-toggle" title="Gạt để đổi tên VA JP / EN">
+                <span>JP / EN</span>
+                <input type="checkbox" class="lang-check" />
+                <span class="toggle-pill">
+                  <span class="toggle-knob"></span>
+                </span>
+              </label>
+            </div>
+
+            <div class="bio-box">
+              <p>
+                ◇ As the Acting Grand Master of the Knights, Jean has always been devoted to her duties and maintaining peace in Mondstadt.
+              </p>
+              <p>
+                She had taken precautions long before the onset of Stormterror's assault, and she will guard Mondstadt with her
+              </p>
+            </div>
+
+            <div class="quote-box">
+              <span>Wind,</span>
+              <span class="quote-line-2">hear me!</span>
+            </div>
+          </div>
+
+          <div class="character-art">
+            <img src="https://placehold.co/460x680/2c3e50/ffffff?text=JEAN+ART" alt="Jean" />
+          </div>
+        </section>
+
+        <!-- AMBER -->
+        <section id="char-amber" class="char-panel">
+          <div class="char-info">
+            <h1 class="char-name">AMBER</h1>
+
+            <div class="va-row">
+              <div class="va-box">
+                <span>◇</span>
+                <span class="va-jp">VA: IWAMI Manaka</span>
+                <span class="va-en">VA: Kelly Baskin</span>
+              </div>
+              <span class="voice-badge">🎙</span>
+              <label class="lang-toggle">
+                <span>JP / EN</span>
+                <input type="checkbox" class="lang-check" />
+                <span class="toggle-pill">
+                  <span class="toggle-knob"></span>
+                </span>
+              </label>
+            </div>
+
+            <div class="bio-box">
+              <p>
+                ◇ A perky, straightforward girl, who is also the only Outrider of the Knights of Favonius.
+              </p>
+              <p>
+                Her amazing mastery of the glider has made her a three-time winner of the Gliding Championship in Mondstadt.
+              </p>
+            </div>
+
+            <div class="quote-box">
+              <span>Outrider Amber,</span>
+              <span class="quote-line-2">reporting for duty!</span>
+            </div>
+          </div>
+
+          <div class="character-art">
+            <img src="https://placehold.co/460x680/7f1d1d/ffffff?text=AMBER+ART" alt="Amber" />
+          </div>
+        </section>
+
+        <!-- LISA -->
+        <section id="char-lisa" class="char-panel">
+          <div class="char-info">
+            <h1 class="char-name">LISA</h1>
+
+            <div class="va-row">
+              <div class="va-box">
+                <span>◇</span>
+                <span class="va-jp">VA: TANAKA Rie</span>
+                <span class="va-en">VA: Mara Junot</span>
+              </div>
+              <span class="voice-badge">🎙</span>
+              <label class="lang-toggle">
+                <span>JP / EN</span>
+                <input type="checkbox" class="lang-check" />
+                <span class="toggle-pill">
+                  <span class="toggle-knob"></span>
+                </span>
+              </label>
+            </div>
+
+            <div class="bio-box">
+              <p>
+                ◇ She is an intellectual witch who can never get enough naps. As the Librarian of the Knights of Favonius, Lisa is smart in that she always knows exactly what to do with whatever troubles her.
+              </p>
+              <p>
+                As much as she loves her sleep, she still manages to keep everything under control in a calm, composed manner.
+              </p>
+            </div>
+
+            <div class="quote-box">
+              <span>Come a little closer,</span>
+              <span class="quote-line-2">cutie~</span>
+            </div>
+          </div>
+
+          <div class="character-art">
+            <img src="https://placehold.co/460x680/581c87/ffffff?text=LISA+ART" alt="Lisa" />
+          </div>
+        </section>
+
+        <!-- KAEYA -->
+        <section id="char-kaeya" class="char-panel">
+          <div class="char-info">
+            <h1 class="char-name">KAEYA</h1>
+
+            <div class="va-row">
+              <div class="va-box">
+                <span>◇</span>
+                <span class="va-jp">VA: TORIUMI Kohsuke</span>
+                <span class="va-en">VA: Josey Montana McCoy</span>
+              </div>
+              <span class="voice-badge">🎙</span>
+              <label class="lang-toggle">
+                <span>JP / EN</span>
+                <input type="checkbox" class="lang-check" />
+                <span class="toggle-pill">
+                  <span class="toggle-knob"></span>
+                </span>
+              </label>
+            </div>
+
+            <div class="bio-box">
+              <p>
+                ◇ In the Knights of Favonius, Kaeya is the most trusted aide for the Acting Grand Master Jean. You can always count on him to solve any intractable problems.
+              </p>
+              <p>
+                Everyone in Mondstadt loves Kaeya, but no one knows what secrets this witty, charming knight has.
+              </p>
+            </div>
+
+            <div class="quote-box">
+              <span>Freeze!</span>
+              <span class="quote-line-2">Don't get frostbite.</span>
+            </div>
+          </div>
+
+          <div class="character-art">
+            <img src="https://placehold.co/460x680/1e3a8a/ffffff?text=KAEYA+ART" alt="Kaeya" />
+          </div>
+        </section>
+
+        <!-- BARBARA -->
+        <section id="char-barbara" class="char-panel">
+          <div class="char-info">
+            <h1 class="char-name">BARBARA</h1>
+
+            <div class="va-row">
+              <div class="va-box">
+                <span>◇</span>
+                <span class="va-jp">VA: KITO Akari</span>
+                <span class="va-en">VA: Laura Stahl</span>
+              </div>
+              <span class="voice-badge">🎙</span>
+              <label class="lang-toggle">
+                <span>JP / EN</span>
+                <input type="checkbox" class="lang-check" />
+                <span class="toggle-pill">
+                  <span class="toggle-knob"></span>
+                </span>
+              </label>
+            </div>
+
+            <div class="bio-box">
+              <p>
+                ◇ The Deaconess of the Favonius Church and a shining starlet adored by all.
+              </p>
+              <p>
+                Although the concept of a starlet is rather novel in a city of bards, the people of Mondstadt love Barbara nonetheless.
+              </p>
+            </div>
+
+            <div class="quote-box">
+              <span>Let the show</span>
+              <span class="quote-line-2">begin!</span>
+            </div>
+          </div>
+
+          <div class="character-art">
+            <img src="https://placehold.co/460x680/0369a1/ffffff?text=BARBARA+ART" alt="Barbara" />
+          </div>
+        </section>
+
+        <!-- DILUC -->
+        <section id="char-diluc" class="char-panel">
+          <div class="char-info">
+            <h1 class="char-name">DILUC</h1>
+
+            <div class="va-row">
+              <div class="va-box">
+                <span>◇</span>
+                <span class="va-jp">VA: ONO Kensho</span>
+                <span class="va-en">VA: Sean Chiplock</span>
+              </div>
+              <span class="voice-badge">🎙</span>
+              <label class="lang-toggle">
+                <span>JP / EN</span>
+                <input type="checkbox" class="lang-check" />
+                <span class="toggle-pill">
+                  <span class="toggle-knob"></span>
+                </span>
+              </label>
+            </div>
+
+            <div class="bio-box">
+              <p>
+                ◇ As the wealthiest gentleman in Mondstadt, the ever-dapper Diluc always presents himself as the epitome of perfection.
+              </p>
+              <p>
+                But behind the courteous visage burns a zealous soul that has sworn to protect Mondstadt at all costs.
+              </p>
+            </div>
+
+            <div class="quote-box">
+              <span>Retribution!</span>
+              <span class="quote-line-2">Dawn will break.</span>
+            </div>
+          </div>
+
+          <div class="character-art">
+            <img src="https://placehold.co/460x680/991b1b/ffffff?text=DILUC+ART" alt="Diluc" />
+          </div>
+        </section>
+      </div>
+
+      <!-- Tiêu đề khu vực góc phải -->
+      <div class="region-watermark">
+        <div class="sub">▸▸▸ CHARACTER INTRODUCTION</div>
+        <div class="title">Mondstadt</div>
+      </div>
+    </main>
+
+    <!-- Thanh chọn nhân vật phía dưới -->
+    <footer class="roster-bar">
+      <a href="#char-diluc" class="arrow-icon" title="Đi tới Diluc">‹</a>
+
+      <div class="roster-list">
+        <a href="#char-jean" class="char-card">
+          <div class="char-thumb">
+            <img src="https://placehold.co/80x80/e2e8f0/1a202c?text=Jean" alt="Jean" />
+          </div>
+          <span class="char-card-name">Jean</span>
+        </a>
+
+        <a href="#char-amber" class="char-card">
+          <div class="char-thumb">
+            <img src="https://placehold.co/80x80/7f1d1d/ffffff?text=Amber" alt="Amber" />
+          </div>
+          <span class="char-card-name">Amber</span>
+        </a>
+
+        <a href="#char-lisa" class="char-card">
+          <div class="char-thumb">
+            <img src="https://placehold.co/80x80/581c87/ffffff?text=Lisa" alt="Lisa" />
+          </div>
+          <span class="char-card-name">Lisa</span>
+        </a>
+
+        <a href="#char-kaeya" class="char-card">
+          <div class="char-thumb">
+            <img src="https://placehold.co/80x80/1e3a8a/ffffff?text=Kaeya" alt="Kaeya" />
+          </div>
+          <span class="char-card-name">Kaeya</span>
+        </a>
+
+        <a href="#char-barbara" class="char-card">
+          <div class="char-thumb">
+            <img src="https://placehold.co/80x80/0369a1/ffffff?text=Barbara" alt="Barbara" />
+          </div>
+          <span class="char-card-name">Barbara</span>
+        </a>
+
+        <a href="#char-diluc" class="char-card">
+          <div class="char-thumb">
+            <img src="https://placehold.co/80x80/991b1b/ffffff?text=Diluc" alt="Diluc" />
+          </div>
+          <span class="char-card-name">Diluc</span>
+        </a>
+      </div>
+
+      <a href="#char-amber" class="arrow-icon" title="Đi tới Amber">›</a>
+    </footer>
+  </div>
+
+  <!-- Modal Log In bằng CSS :checked -->
+  <div class="modal-backdrop login-modal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>HoYoverse Account Log In</h3>
+        <label for="login-modal-toggle" class="modal-close">✕</label>
+      </div>
+      <div class="modal-body">
+        <label>Tên tài khoản / Email</label>
+        <input type="text" class="modal-input" placeholder="Traveler" />
+        <label>Mật khẩu</label>
+        <input type="password" class="modal-input" placeholder="••••••••" />
+        <label for="login-modal-toggle" class="modal-submit">Đóng / Xác nhận (CSS)</label>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Download bằng CSS :checked -->
+  <div class="modal-backdrop download-modal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>Download Game</h3>
+        <label for="download-modal-toggle" class="modal-close">✕</label>
+      </div>
+      <div class="modal-body">
+        <p>Trình cài đặt mẫu cho PC / Mobile (chế độ tĩnh không JS).</p>
+        <label for="download-modal-toggle" class="modal-submit">Đóng</label>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
